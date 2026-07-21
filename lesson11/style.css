@@ -1,0 +1,87 @@
+body{
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    background: #f5f5f0;
+    margin: 0;
+    font-family: sans-serif;
+  ;
+}
+
+.container{
+    max-width: 600px;
+    width: 100%;
+    padding: 20px;
+}
+
+.battle{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
+    
+}
+
+.pokemon1, .pokemon2{
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+}
+
+
+.pokemon1 .name, .pokemon2 .name{
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.pokemon1 .hp, .pokemon2 .hp{
+    font-size: 25px;
+    color: red
+}
+
+
+.attack{
+    background-color: rgb(75, 69, 69);
+    color: white;
+    border: none;
+    display: block;
+    margin: 10px 220px;
+}
+
+.reset{
+    background-color: rgb(233, 127, 85);
+    color: white;
+    border: none;
+    display: block;
+    margin: 10px 220px;
+}
+
+button{
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover{
+    opacity: 20%;
+    background-color: rgb(37, 105, 194);
+}
+
+.moves{
+    border: 1px solid;
+    list-style-type: none;
+    padding: 0;
+}
+
+.moves li{
+    border: 1px solid rgb(189, 172, 115);
+    border-style: dotted;
+    padding: 10px;
+    margin: 10px;
+}
+
+.moves li:nth-child(even){
+    background-color: rgb(185, 120, 120);
+}
